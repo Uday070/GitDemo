@@ -8,6 +8,12 @@ public class NewClass {
 		System.out.println("Two");
 		System.out.println("Three");
 		System.out.println("Four");
+		
+		//New Changes
+		System.out.println("Five");
+		System.out.println("Six");
+		System.out.println("Seven");
+		System.out.println("Eight");
 	}
 
 }

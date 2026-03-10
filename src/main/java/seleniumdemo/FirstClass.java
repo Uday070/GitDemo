@@ -7,7 +7,12 @@ public class FirstClass {
 		Scanner sc = new Scanner(System.in);
 		int n = sc.nextInt();
 		for(int i=1;i<=10;i++) {
-			System.out.println(n * i);			
+			System.out.println(n * i);	
+			//New Changes
+			System.out.println("Five");
+			System.out.println("Six");
+			System.out.println("Seven");
+			System.out.println("Eight");
 		}
 		
 		
